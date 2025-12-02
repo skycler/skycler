@@ -2,11 +2,11 @@
 
 ### About Me
 
-I'm a software developer passionate about building diverse projects across multiple programming languages and domains.
+I'm a software engineer with a quantitative background, passionate about experimenting across multiple programming languages and domains.
 
 ### 🛠️ My Work
 
-I work with a variety of technologies including:
+I work with a variety of technologies, including:
 
 - **C# / .NET** - APIs, Kafka integrations, table recognition libraries
 - **C++** - Game engines (Tetris), metaprogramming, cross-platform development
